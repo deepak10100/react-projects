@@ -8,8 +8,8 @@ This repository contains **two React projects**:
 ---
 
 ## 🌍 Live Demos
-- GitHub User Search: [Live Demo](https://your-github-search-demo.netlify.app)  
-- React Todo App: [Live Demo](https://your-todo-demo.netlify.app)  
+- GitHub User Search: [Live Demo](https://react-projects-jet-three.vercel.app/github)  
+- React Todo App: [Live Demo](https://react-projects-jet-three.vercel.app/)  
 
 *(Replace with your deployed Netlify/Vercel links)*
 
@@ -26,3 +26,29 @@ This repository contains **two React projects**:
 ---
 
 ## 📂 Folder Structure
+todoApp/
+│── node_modules/          # Dependencies
+│── public/                # Public assets
+│── src/                   # Main source code
+│   ├── app/
+│   │   └── store.js       # Redux store configuration
+│   ├── assets/            # Images, logos, static assets
+│   ├── components/        # React components
+│   │   ├── Githubs.jsx    # GitHub user search
+│   │   ├── Home.jsx       # Home page
+│   │   ├── Navabar.jsx    # Navigation bar
+│   │   ├── Todo.jsx       # Todo form + search
+│   │   └── TodoList.jsx   # Todo table (list of tasks)
+│   ├── features/          
+│   │   └── userSlice.js   # Redux slice for todo
+│   ├── App.css            # Global styles
+│   ├── App.jsx            # Main App component
+│   ├── index.css          # Styles entry
+│   ├── main.jsx           # React entry file
+│
+├── .gitignore             # Git ignore file
+├── eslint.config.js       # ESLint config
+├── index.html             # HTML entry file
+├── package.json           # Project dependencies & scripts
+├── vite.config.js         # Vite config
+├── README.md              # Project documentation
